@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Angel, With Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream:#faf5ed;
+  --white:#fffdf9;
+  --rose:#b77b79;
+  --gold:#c7a477;
+  --dark:#493a37;
+  --muted:#938078;
+  --light:#eee1d5;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:var(--cream);
+  color:var(--dark);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+
+button { font-family:inherit; cursor:pointer; }
+
+a { text-decoration:none; color:inherit; }
+
+/* PRELOADER */
+
+#loader {
+  position:fixed;
+  inset:0;
+  background:var(--cream);
+  z-index:9999;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  transition:opacity 1s, visibility 1s;
+}
+
+#loader h1 {
+  font-family:'Great Vibes',cursive;
+  font-size:65px;
+  color:var(--rose);
+}
+
+#loader p {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:10px;
+}
+
+.loader-heart {
+  font-size:30px;
+  color:var(--rose);
+  animation:pulse 1s infinite;
+  margin-bottom:15px;
+}
+
+#loader.hide {
+  opacity:0;
+  visibility:hidden;
+}
+
+/* NAVIGATION */
+
+nav {
+  position:absolute;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 7%;
+  z-index:10;
+}
+
+.logo {
+  font-family:'Great Vibes',cursive;
+  font-size:30px;
+  color:var(--rose);
+}
+
+.nav-links {
+  display:flex;
+  gap:25px;
+  font-size:11px;
+  letter-spacing:1px;
+  color:var(--muted);
+}
+
+.nav-links a:hover { color:var(--rose); }
+
+/* HERO */
+
+.hero {
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:110px 20px 70px;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 15% 20%,#ead9ca 0,transparent 38%),
+    radial-gradient(ellipse at 90% 80%,#e9d4d1 0,transparent 38%),
+    var(--cream);
+}
+
+.hero::before {
+  content:"";
+  position:absolute;
+  inset:25px;
+  border:1px solid #c7a47755;
+  pointer-events:none;
+}
+
+.hero-content {
+  max-width:750px;
+  animation:fadeUp 1.5s ease;
+  position:relative;
+  z-index:2;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:5px;
+  text-transform:uppercase;
+  margin-bottom:28px;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+  font-size:clamp(55px,10vw,105px);
+  line-height:1.15;
+  color:var(--dark);
+}
+
+.hero h1 em {
+  color:var(--rose);
+  font-weight:400;
+}
+
+.hero-description {
+  max-width:470px;
+  margin:25px auto 35px;
+  line-height:2;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.signature {
+  font-family:'Great Vibes',cursive;
+  font-size:32px;
+  color:var(--rose);
+  margin-bottom:35px;
+}
+
+.main-btn {
+  padding:16px 35px;
+  border:1px solid var(--rose);
+  background:var(--rose);
+  color:white;
+  border-radius:40px;
+  font-size:11px;
+  letter-spacing:2px;
+  transition:.3s;
+  box-shadow:0 10px 25px #b77b7925;
+}
+
+.main-btn:hover {
+  background:transparent;
+  color:var(--rose);
+  transform:translateY(-4px);
+}
+
+.scroll-note {
+  position:absolute;
+  bottom:38px;
+  font-size:9px;
+  letter-spacing:3px;
+  color:var(--gold);
+}
+
+/* GENERAL SECTIONS */
+
+section.content {
+  padding:100px 7%;
+  text-align:center;
+}
+
+.section-label {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:5px;
+  margin-bottom:18px;
+  text-transform:uppercase;
+}
+
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(35px,6vw,55px);
+  font-weight:400;
+  color:var(--dark);
+  margin-bottom:20px;
+}
+
+.section-title em { color:var(--rose); }
+
+.section-text {
+  max-width:510px;
+  margin:0 auto 45px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:2;
+}
+
+.divider {
+  color:var(--gold);
+  font-size:22px;
+  margin:20px 0;
+}
+
+/* LOVE LETTER */
+
+.letter-section {
+  background:var(--white);
+}
+
+.letter {
+  max-width:700px;
+  margin:auto;
+  background:#fbf6ef;
+  border:1px solid #e6d7c9;
+  padding:55px 45px;
+  position:relative;
+  box-shadow:0 15px 50px #78605210;
+  text-align:left;
+}
+
+.letter::before {
+  content:"";
+  position:absolute;
+  inset:12px;
+  border:1px solid #c7a47755;
+  pointer-events:none;
+}
+
+.letter-date {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:2px;
+  margin-bottom:30px;
+}
+
+.letter h3 {
+  font-family:'Great Vibes',cursive;
+  color:var(--rose);
+  font-size:39px;
+  margin-bottom:20px;
+}
+
+.letter p {
+  color:#786761;
+  font-size:13px;
+  line-height:2.2;
+  margin-bottom:18px;
+}
+
+.letter-sign {
+  font-family:'Great Vibes',cursive;
+  color:var(--rose);
+  font-size:32px;
+  text-align:right;
+  margin-top:25px;
+}
+
+.letter-toggle {
+  margin-top:30px;
+  padding:13px 27px;
+  border:1px solid var(--gold);
+  border-radius:30px;
+  background:transparent;
+  color:var(--rose);
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+#letter-content {
+  display:none;
+}
+
+#letter-content.show {
+  display:block;
+  animation:fadeUp .8s ease;
+}
+
+/* REASONS */
+
+.reasons-section {
+  background:var(--cream);
+}
+
+.reasons-grid {
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.reason-card {
+  background:var(--white);
+  padding:35px 20px;
+  border:1px solid #eadfd4;
+  transition:.3s;
+  cursor:pointer;
+  min-height:190px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.reason-card:hover {
+  transform:translateY(-8px);
+  border-color:var(--gold);
+  box-shadow:0 15px 30px #8d655515;
+}
+
+.reason-icon {
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.reason-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:19px;
+  color:var(--rose);
+  margin-bottom:10px;
+}
+
+.reason-card p {
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.8;
+}
+
+/* PROMISES */
+
+.promises-section {
+  background:linear-gradient(140deg,#f2e6dc,#fffaf5);
+}
+
+.promises {
+  max-width:650px;
+  margin:auto;
+  text-align:left;
+}
+
+.promise {
+  padding:22px 10px;
+  border-bottom:1px solid #d8c3af70;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.promise span {
+  color:var(--gold);
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+}
+
+.promise p {
+  color:var(--dark);
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+}
+
+/* MUSIC */
+
+.music-section {
+  background:var(--white);
+}
+
+.music-card {
+  max-width:500px;
+  margin:auto;
+  padding:35px 25px;
+  background:var(--cream);
+  border:1px solid #e5d4c6;
+  box-shadow:0 15px 40px #8d655510;
+}
+
+.music-cover {
+  width:120px;
+  height:120px;
+  margin:0 auto 22px;
+  border-radius:50%;
+  background:radial-gradient(circle,#f6e8d9,#c18c83);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:40px;
+  border:5px solid #fff;
+  box-shadow:0 5px 20px #b77b7940;
+}
+
+.music-card h3 {
+  font-family:'Playfair Display',serif;
+  color:var(--rose);
+  font-size:25px;
+  margin-bottom:8px;
+}
+
+.music-card p {
+  color:var(--muted);
+  font-size:11px;
+  margin-bottom:22px;
+}
+
+#spotify-player {
+  width:100%;
+  min-height:152px;
+}
+
+.music-status {
+  font-size:11px;
+  color:var(--rose);
+  margin-top:12px;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+  background:var(--cream);
+}
+
+.countdown {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+  max-width:600px;
+  margin:45px auto 25px;
+}
+
+.time-box {
+  background:var(--white);
+  border:1px solid #ddc7b6;
+  min-width:100px;
+  padding:25px 15px;
+  box-shadow:0 8px 25px #8d655510;
+}
+
+.time-box strong {
+  display:block;
+  font-family:'Playfair Display',serif;
+  font-size:39px;
+  font-weight:400;
+  color:var(--rose);
+}
+
+.time-box span {
+  color:var(--gold);
+  font-size:9px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+#countdown-message {
+  font-family:'Playfair Display',serif;
+  color:var(--rose);
+  font-style:italic;
+  font-size:18px;
+}
+
+/* SURPRISE */
+
+.surprise-section {
+  background:var(--white);
+}
+
+.surprise-card {
+  max-width:620px;
+  margin:auto;
+  padding:60px 30px;
+  background:var(--cream);
+  border:1px solid #ddc7b6;
+  box-shadow:0 15px 45px #8d655510;
+}
+
+.surprise-card .heart {
+  font-size:35px;
+  color:var(--rose);
+  margin-bottom:25px;
+}
+
+.surprise-card h3 {
+  font-family:'Great Vibes',cursive;
+  font-size:55px;
+  font-weight:400;
+  color:var(--rose);
+  margin-bottom:20px;
+}
+
+.surprise-card p {
+  color:var(--muted);
+  line-height:2;
+  font-size:13px;
+  max-width:430px;
+  margin:0 auto 30px;
+}
+
+.answer-buttons {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.answer-buttons button {
+  padding:14px 23px;
+  border-radius:30px;
+  border:1px solid var(--rose);
+  background:var(--rose);
+  color:white;
+  font-size:11px;
+  letter-spacing:1px;
+  transition:.3s;
+}
+
+.answer-buttons button:hover {
+  transform:scale(1.06);
+}
+
+.answer-buttons .hug {
+  background:transparent;
+  color:var(--rose);
+}
+
+#answer {
+  font-family:'Playfair Display',serif;
+  color:var(--rose);
+  font-size:20px;
+  line-height:1.8;
+  margin-top:30px;
+}
+
+/* ENDING */
+
+.ending {
+  padding:90px 20px;
+  background:#efe1d6;
+  text-align:center;
+}
+
+.ending h2 {
+  font-family:'Great Vibes',cursive;
+  font-size:65px;
+  font-weight:400;
+  color:var(--rose);
+}
+
+.ending p {
+  color:var(--muted);
+  font-size:12px;
+  letter-spacing:1px;
+  margin-top:15px;
+  line-height:2;
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  background:#e8d9cf;
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:1px;
+}
+
+/* HEARTS */
+
+.floating-heart {
+  position:fixed;
+  bottom:-40px;
+  color:var(--rose);
+  pointer-events:none;
+  z-index:99;
+  animation:floatUp 7s linear forwards;
+}
+
+/* ANIMATIONS */
+
+@keyframes pulse {
+  50% { transform:scale(1.25); }
+}
+
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(25px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+@keyframes floatUp {
+  to {
+    transform:translateY(-110vh) rotate(45deg);
+    opacity:0;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+  nav { padding:20px 7%; }
+  .nav-links { gap:12px; font-size:9px; }
+  .reasons-grid { grid-template-columns:1fr 1fr; }
+  .letter { padding:40px 25px; }
+  .time-box { min-width:72px; padding:18px 10px; }
+  .time-box strong { font-size:29px; }
+}
+
+@media(max-width:380px) {
+  .nav-links { gap:8px; font-size:8px; }
+  .reasons-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PRELOADER -->
+
+<div id="loader">
+  <div class="loader-heart">♡</div>
+  <h1>For Angel</h1>
+  <p>MADE WITH LOVE</p>
+</div>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+  <div class="logo">My Angel ♡</div>
+
+  <div class="nav-links">
+    <a href="#letter">LETTER</a>
+    <a href="#reasons">LOVE</a>
+    <a href="#music">MUSIC</a>
+    <a href="#surprise">SURPRISE</a>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+  <div class="hero-content">
+
+    <div class="eyebrow">A little world made just for you</div>
+
+    <h1>To My <em>Angel</em></h1>
+
+    <p class="hero-description">
+      If I could give you one thing in this world,
+      it would be the ability to see yourself
+      through my eyes.
+
+      Then you'd understand just how special
+      you are to me.
+    </p>
+
+    <div class="signature">With all my love ♡</div>
+
+    <button class="main-btn" onclick="openMyHeart()">
+      OPEN MY HEART ♡
+    </button>
+
+  </div>
+
+  <div class="scroll-note">SCROLL TO DISCOVER ↓</div>
+
+</header>
+
+
+<!-- LOVE LETTER -->
+
+<section class="content letter-section" id="letter">
+
+  <div class="section-label">Words from my heart</div>
+
+  <h2 class="section-title">A Letter For <em>You</em></h2>
+
+  <p class="section-text">
+    Some feelings are too beautiful to keep to yourself.
+    So I decided to put a few of mine into words.
+  </p>
+
+  <div class="letter">
+
+    <div class="letter-date">A LITTLE NOTE • JUST FOR YOU</div>
+
+    <h3>My Dearest Angel,</h3>
+
+    <p>
+      I honestly don't think words will ever be enough
+      to explain how much you mean to me.
+    </p>
+
+    <p>
+      You have this beautiful way of making my days
+      brighter, my smiles bigger and my heart happier.
+      Even the smallest moments with you become
+      memories I never want to forget.
+    </p>
+
+    <p>
+      I don't promise that every day will be perfect.
+      But I promise that I will keep choosing you,
+      appreciating you and finding new reasons
+      to love you.
+    </p>
+
+    <div id="letter-content">
+
+      <p>
+        I hope you never question how special you are
+        to me. You deserve kindness, patience,
+        laughter, reassurance and a love that
+        makes you feel appreciated.
+      </p>
+
+      <p>
+        Thank you for being you.
+        Thank you for being part of my story.
+        And thank you for giving me so many
+        reasons to smile.
+      </p>
+
+      <p>
+        If I had to choose all over again,
+        I'd still want it to be you.
+      </p>
+
+    </div>
+
+    <button class="letter-toggle" onclick="toggleLetter()" id="letterButton">
+      READ THE REST OF MY LETTER ♡
+    </button>
+
+    <div class="letter-sign">
+      Forever yours ♡
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- REASONS -->
+
+<section class="content reasons-section" id="reasons">
+
+  <div class="section-label">A million little things</div>
+
+  <h2 class="section-title">Why You're <em>Special</em></h2>
+
+  <p class="section-text">
+    I could write a thousand reasons,
+    but here are just a few.
+    Tap a card for a little reminder. ❤️
+  </p>
+
+  <div class="reasons-grid">
+
+    <div class="reason-card" onclick="revealReason(this)">
+      <div class="reason-icon">♡</div>
+      <h3>Your Heart</h3>
+      <p>Tap to discover why...</p>
+      <span hidden>Your beautiful heart makes everything feel warmer.</span>
+    </div>
+
+    <div class="reason-card" onclick="revealReason(this)">
+      <div class="reason-icon">✧</div>
+      <h3>Your Smile</h3>
+      <p>Tap to discover why...</p>
+      <span hidden>Your smile can turn even an ordinary day around.</span>
+    </div>
+
+    <div class="reason-card" onclick="revealReason(this)">
+      <div class="reason-icon">☁</div>
+      <h3>Your Presence</h3>
+      <p>Tap to discover why...</p>
+      <span hidden>Everything feels a little better when you're around.</span>
+    </div>
+
+    <div class="reason-card" onclick="revealReason(this)">
+      <div class="reason-icon">✿</div>
+      <h3>Your Personality</h3>
+      <p>Tap to discover why...</p>
+      <span hidden>There is something about you that I never get tired of.</span>
+    </div>
+
+    <div class="reason-card" onclick="revealReason(this)">
+      <div class="reason-icon">♡</div>
+      <h3>Your Love</h3>
+      <p>Tap to discover why...</p>
+      <span hidden>You make me feel lucky to have you in my life.</span>
+    </div>
+
+    <div class="reason-card" onclick="revealReason(this)">
+      <div class="reason-icon">∞</div>
+      <h3>Simply You</h3>
+      <p>Tap to discover why...</p>
+      <span hidden>I don't need another reason. Being you is enough.</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROMISES -->
+
+<section class="content promises-section">
+
+  <div class="section-label">Little things I promise</div>
+
+  <h2 class="section-title">My Promises <em>To You</em></h2>
+
+  <p class="section-text">
+    Not just pretty words.
+    Little reminders of the kind of love
+    I want us to keep building.
+  </p>
+
+  <div class="promises">
+
+    <div class="promise">
+      <span>01</span>
+      <p>To keep making you smile, even on difficult days.</p>
+    </div>
+
+    <div class="promise">
+      <span>02</span>
+      <p>To listen to you and never take your feelings for granted.</p>
+    </div>
+
+    <div class="promise">
+      <span>03</span>
+      <p>To celebrate your little victories and big dreams.</p>
+    </div>
+
+    <div class="promise">
+      <span>04</span>
+      <p>To keep choosing us, one day at a time.</p>
+    </div>
+
+    <div class="promise">
+      <span>05</span>
+      <p>To remind you that you are loved and appreciated.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SPOTIFY -->
+
+<section class="content music-section" id="music">
+
+  <div class="section-label">Our little soundtrack</div>
+
+  <h2 class="section-title">A Song For <em>My Angel</em></h2>
+
+  <p class="section-text">
+    Some songs just hit differently when
+    there's someone special on your mind.
+    This one is dedicated to you.
+  </p>
+
+  <div class="music-card">
+
+    <div class="music-cover">♡</div>
+
+    <h3>Hold On, We're Going Home</h3>
+
+    <p>Drake • A little melody for us</p>
+
+    <div id="spotify-player"></div>
+
+    <div class="music-status" id="music-status">
+      Waiting for our moment ♡
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- COUNTDOWN -->
+
+<section class="content countdown-section" id="countdown">
+
+  <div class="section-label">A special moment awaits</div>
+
+  <h2 class="section-title">Until Our <em>Special Day</em></h2>
+
+  <p class="section-text">
+    Every second is a little reminder
+    that beautiful moments are worth waiting for.
+  </p>
+
+  <div class="countdown">
+
+    <div class="time-box">
+      <strong id="days">00</strong>
+      <span>Days</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="hours">00</strong>
+      <span>Hours</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="minutes">00</strong>
+      <span>Minutes</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="seconds">00</strong>
+      <span>Seconds</span>
+    </div>
+
+  </div>
+
+  <p id="countdown-message">
+    Something beautiful is coming ♡
+  </p>
+
+</section>
+
+
+<!-- SURPRISE -->
+
+<section class="content surprise-section" id="surprise">
+
+  <div class="section-label">The moment you've been waiting for</div>
+
+  <h2 class="section-title">One Last <em>Question</em></h2>
+
+  <p class="section-text">
+    I saved something special for the end.
+    So here's a question straight from my heart.
+  </p>
+
+  <div class="surprise-card">
+
+    <div class="heart">♡</div>
+
+    <h3>My Angel...</h3>
+
+    <p>
+      Through all the smiles, the laughter,
+      the unexpected moments and everything in between...
+
+      Will you keep making beautiful memories with me?
+    </p>
+
+    <div class="answer-buttons">
+
+      <button onclick="sayYes()">
+        YES, ALWAYS ❤️
+      </button>
+
+      <button class="hug" onclick="sayHug()">
+        I NEED A HUG FIRST 🥹
+      </button>
+
+    </div>
+
+    <div id="answer"></div>
+
+  </div>
+
+</section>
+
+
+<!-- FINAL MESSAGE -->
+
+<section class="ending">
+
+  <h2>Always You, Angel.</h2>
+
+  <div class="divider">♡ ✧ ♡</div>
+
+  <p>
+    In a world full of people,
+    I'm grateful our paths crossed.
+
+    <br>
+
+    Here's to us, our memories
+    and all the beautiful chapters ahead.
+  </p>
+
+</section>
+
+
+<footer>
+  CREATED WITH LOVE • JUST FOR ANGEL ♡
+  <br>
+  © 2026
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// ==================================
+// PRELOADER
+// ==================================
+
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    document.getElementById("loader").classList.add("hide");
+  }, 1400);
+});
+
+
+// ==================================
+// SPOTIFY PLAYER
+// ==================================
+
+let spotifyController = null;
+let spotifyReady = false;
+
+window.onSpotifyIframeApiReady = (IFrameAPI) => {
+
+  const element = document.getElementById("spotify-player");
+
+  const options = {
+    width: "100%",
+    height: 152,
+    uri: "spotify:track:6jdOi5U5LBzQrc4c1VT983"
+  };
+
+  IFrameAPI.createController(
+    element,
+    options,
+    (controller) => {
+
+      spotifyController = controller;
+      spotifyReady = true;
+
+      document.getElementById("music-status").textContent =
+        "Your song is ready, Angel ♡";
+
+    }
+  );
+
+};
+
+
+// ==================================
+// OPEN MY HEART
+// ==================================
+
+function openMyHeart() {
+
+  document.getElementById("music").scrollIntoView({
+    behavior: "smooth"
+  });
+
+  const status = document.getElementById("music-status");
+
+  if (spotifyReady && spotifyController) {
+
+    try {
+
+      spotifyController.play();
+
+      status.textContent = "Playing our song ❤️";
+
+    } catch(error) {
+
+      status.textContent =
+        "Tap play on the Spotify player below ♡";
+
+    }
+
+  } else {
+
+    status.textContent =
+      "Spotify is loading. Please tap play below when ready ♡";
+
+  }
+
+  createHearts(15);
+
+}
+
+
+// ==================================
+// LOVE LETTER
+// ==================================
+
+function toggleLetter() {
+
+  const letter = document.getElementById("letter-content");
+  const button = document.getElementById("letterButton");
+
+  letter.classList.toggle("show");
+
+  if (letter.classList.contains("show")) {
+
+    button.textContent = "CLOSE MY LETTER ♡";
+
+  } else {
+
+    button.textContent = "READ THE REST OF MY LETTER ♡";
+
+  }
+
+}
+
+
+// ==================================
+// REASONS I LOVE YOU
+// ==================================
+
+function revealReason(card) {
+
+  const message = card.querySelector("span");
+  const description = card.querySelector("p");
+
+  const opened = card.dataset.opened === "true";
+
+  if (!opened) {
+
+    description.textContent = message.textContent;
+    card.dataset.opened = "true";
+    card.style.background = "#f6e9e1";
+
+  } else {
+
+    description.textContent = "Tap to discover why...";
+    card.dataset.opened = "false";
+    card.style.background = "";
+
+  }
+
+}
+
+
+// ==================================
+// COUNTDOWN
+// ==================================
+
+// 29 December 2026, midnight, visitor's local time.
+
+const specialDate =
+  new Date("2026-12-29T00:00:00").getTime();
+
+function updateCountdown() {
+
+  const now = Date.now();
+  const distance = specialDate - now;
+
+  if (distance <= 0) {
+
+    ["days","hours","minutes","seconds"].forEach(id => {
+      document.getElementById(id).textContent = "00";
+    });
+
+    document.getElementById("countdown-message").textContent =
+      "Our special day is finally here! ❤️";
+
+    return;
+
+  }
+
+  const days = Math.floor(
+    distance / (1000 * 60 * 60 * 24)
+  );
+
+  const hours = Math.floor(
+    (distance / (1000 * 60 * 60)) % 24
+  );
+
+  const minutes = Math.floor(
+    (distance / (1000 * 60)) % 60
+  );
+
+  const seconds = Math.floor(
+    (distance / 1000) % 60
+  );
+
+  document.getElementById("days").textContent = days;
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+// ==================================
+// SURPRISE QUESTION
+// ==================================
+
+function sayYes() {
+
+  document.getElementById("answer").innerHTML =
+
+    "YOU JUST MADE MY HEART SO HAPPY! ❤️🥹" +
+    "<br><br>" +
+
+    "Here's to us, to every laugh, every memory " +
+    "and every beautiful moment still waiting for us." +
+
+    "<br><br>" +
+
+    "I choose you, Angel. Always. ♡";
+
+  createHearts(40);
+
+}
+
+function sayHug() {
+
+  document.getElementById("answer").innerHTML =
+
+    "Come here, beautiful! 🤗❤️" +
+    "<br><br>" +
+
+    "Sending you the warmest hug and a million kisses." +
+
+    "<br><br>" +
+
+    "You deserve all the love in this world. ♡";
+
+  createHearts(25);
+
+}
+
+
+// ==================================
+// FLOATING HEARTS
+// ==================================
+
+function createHearts(amount) {
+
+  for (let i = 0; i < amount; i++) {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+
+    heart.textContent =
+      Math.random() > 0.5 ? "♥" : "♡";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+      (14 + Math.random() * 25) + "px";
+
+    heart.style.animationDuration =
+      (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 8000);
+
+  }
+
+}
+
+setInterval(() => createHearts(1), 3000);
+
+</script>
+
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+
+</body>
+</html>
